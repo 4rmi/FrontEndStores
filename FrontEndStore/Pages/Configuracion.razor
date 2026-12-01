@@ -1,0 +1,57 @@
+﻿@page "/configuracion"
+@using FrontEndStore.Models
+@using FrontEndStore.Services
+@inject EquipoService EquipoService
+@inject IJSRuntime JS
+
+<div class="container-fluid py-4">
+
+    <!--  Encabezado  -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h6 class="text-uppercase text-muted fw-bold mb-1" style="font-size: 0.75rem; letter-spacing: 1px;">Centro de Operaciones</h6>
+            <h1 class="fw-bold mb-1" style="color:var(--text-main)">Configuraciones</h1>
+            <p class="text-muted mb-0">Perfiles y preferencias de almacén * todos los almacenes</p>
+        </div>     
+
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div class="custom-card p-0 overflow-hidden">
+            <div class="table-responsive">
+                <div class="table custom-table mb-0">
+                    <h1>Permisos por Operario</h1>
+                    <span>Operario:</span>   <p>recepciones,preparación y expediciones.</p>
+                    <span>Supervisor:</span> <p>operaciones,inventario e incidencias.</p>
+                    <span>Administración:</span> <p>acceso a todas las secciones y configuración.</p>
+                </div>
+
+            </div>
+        </div>
+        <div class="custom-card p-0 overflow-hidden">
+            <div class="table-responsive">
+                <div class="table custom-table mb-0">
+                    <h1>Preferencias</h1>
+                    <span>Almacén preferido</span>
+                    <button class="btn btn-primary-custom d-flex align-items-center gap-2" @onclick="MostrarFormularioAlta">
+                        <span style="font-size: 1.2rem; line-height: 1;">Guardar preferencia</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+   
+
+</div>
+
+
+
+@code {
+
+
+    public void MostrarFormularioAlta()
+    {
+        
+    }
+}

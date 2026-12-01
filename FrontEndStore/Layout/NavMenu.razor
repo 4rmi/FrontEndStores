@@ -1,0 +1,85 @@
+﻿<!--  Aquí va el encabezado.  -->
+<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid position-relative d-flex justify-content-center align-items-center">
+
+        <img src="images/iconwhite100.svg" alt="Sistema de Gestión para almacén" class="brand-logo"/>
+        
+        <button title="Navigation menu" class="navbar-toggler" @onclick="ToggleNavMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="@NavMenuCssClass nav-scrollable" @onclick="ToggleNavMenu">
+    <nav class="nav flex-column">
+
+        <!--  Enlaces de navegación.  -->
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link " href="" Match="NavLinkMatch.All">
+                <span class="bi bi-house-door-fill" aria-hidden="true"></span> Dashboard
+            </NavLink>
+        </div>
+        
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="inventario">
+                <span class="bi bi-archive-fill" aria-hidden="true"></span> Inventario
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="recepciones">
+                <span class="bi bi-box-arrow-in-down-left" aria-hidden="true"></span> Recepciones
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="ubicaciones">
+                <span class="bi bi-geo-alt-fill" aria-hidden="true"></span> Ubicaciones
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="movimientos">
+                <span class="bi bi-arrow-left-right" aria-hidden="true"></span> Movimientos
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="expediciones">
+                <span class="bi bi-box-arrow-up" aria-hidden="true"></span> Expediciones
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="incidencias">   
+                <span class="bi bi-exclamation-triangle-fill" aria-hidden="true"></span> Incidencias
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="informes">
+                <span class="bi bi-graph-up" aria-hidden="true"></span> Informes
+            </NavLink>
+        </div>
+
+        <div class="nav-item px-3">
+            <NavLink class="nav-link" href="configuracion">
+                <span class="bi bi-gear-fill" aria-hidden="true"></span> Configuración
+            </NavLink>
+        </div>               
+    </nav>    
+</div>
+
+
+@code {
+
+    private bool collapseNavMenu = true;
+
+    private string? NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+}

@@ -1,0 +1,45 @@
+﻿@page "/informes"
+@using FrontEndStore.Models
+@using FrontEndStore.Services
+@inject EquipoService EquipoService
+@inject IJSRuntime JS
+
+<div class="container-fluid py-4">
+
+    <!--  Encabezado  -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h6 class="text-uppercase text-muted fw-bold mb-1" style="font-size: 0.75rem; letter-spacing:1px">Centro de Operaciones</h6>
+            <h1 class="fw-bold mb-1" style="color:var(--text-main)">Informes</h1>
+            <p class="text-muted mb-0">Indicadores calculados de tus registros *Todos los almacenes.</p>
+        </div>
+
+    </div>
+
+    <!-- Filtros (Visuales, Adaptados al diseño)  -->
+
+
+    <div class="custom-card py-3 mb-4">
+        <div class="row g-3 align-items-end">
+            <div class="col-mc-3">
+                <p>Periodo de movimientos</p>
+                <button class="btn btn-primary-custom de-flex align-items-center gap-2" @onclick="MostrarFormularioAlta">Últimos 30 días</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+@code {
+
+
+    public void MostrarFormularioAlta()
+    {
+        
+    }
+
+}

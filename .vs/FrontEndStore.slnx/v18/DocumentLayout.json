@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ArmandoGordilloSilva\\Documentos\\CSharp\\Curso-C#-HLEON-UDEMY\\FrontEndStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7534680E-52E1-EA93-56BD-47885E7DC086}|FrontEndStore\\FrontEndStore.csproj|c:\\users\\armandogordillosilva\\documentos\\csharp\\curso-c#-hleon-udemy\\frontendstore\\frontendstore\\pages\\ubicaciones.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7534680E-52E1-EA93-56BD-47885E7DC086}|FrontEndStore\\FrontEndStore.csproj|solutionrelative:frontendstore\\pages\\ubicaciones.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7534680E-52E1-EA93-56BD-47885E7DC086}|FrontEndStore\\FrontEndStore.csproj|c:\\users\\armandogordillosilva\\documentos\\csharp\\curso-c#-hleon-udemy\\frontendstore\\frontendstore\\pages\\equipo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7534680E-52E1-EA93-56BD-47885E7DC086}|FrontEndStore\\FrontEndStore.csproj|solutionrelative:frontendstore\\pages\\equipo.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 343,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ubicaciones.razor",
+              "DocumentMoniker": "C:\\Users\\ArmandoGordilloSilva\\Documentos\\CSharp\\Curso-C#-HLEON-UDEMY\\FrontEndStore\\FrontEndStore\\Pages\\Ubicaciones.razor",
+              "RelativeDocumentMoniker": "FrontEndStore\\Pages\\Ubicaciones.razor",
+              "ToolTip": "C:\\Users\\ArmandoGordilloSilva\\Documentos\\CSharp\\Curso-C#-HLEON-UDEMY\\FrontEndStore\\FrontEndStore\\Pages\\Ubicaciones.razor",
+              "RelativeToolTip": "FrontEndStore\\Pages\\Ubicaciones.razor",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwCUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T23:47:24.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Equipo.razor",
+              "DocumentMoniker": "C:\\Users\\ArmandoGordilloSilva\\Documentos\\CSharp\\Curso-C#-HLEON-UDEMY\\FrontEndStore\\FrontEndStore\\Pages\\Equipo.razor",
+              "RelativeDocumentMoniker": "FrontEndStore\\Pages\\Equipo.razor",
+              "ToolTip": "C:\\Users\\ArmandoGordilloSilva\\Documentos\\CSharp\\Curso-C#-HLEON-UDEMY\\FrontEndStore\\FrontEndStore\\Pages\\Equipo.razor",
+              "RelativeToolTip": "FrontEndStore\\Pages\\Equipo.razor",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAMkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T17:26:57.443Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

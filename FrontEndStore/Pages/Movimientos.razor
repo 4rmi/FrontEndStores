@@ -1,0 +1,40 @@
+﻿@page "/movimientos"
+@using FrontEndStore.Models
+@using FrontEndStore.Services
+@inject EquipoService EquipoService
+@inject IJSRuntime JS
+
+<div class="container-fluid py-4">
+    <div>
+        <h6 class="text-uppercase text-muted fw-bold mb-1" style="font-size: 0.75rem; letter-spacing:1px;">Centro de Operaciones</h6>
+        <h1 class="fw-bold mb-1" style="color:var(--text-main);">Movimientos</h1>
+         <p class="text-muted mb-0">Visión operativa en tiempo real * Central CDMX</p>
+    </div>
+
+    <!-- Filtros ( Visuales, adaptados al diseño.)  -->
+    
+    <div class="custom-card py-3 mb-4">
+        <div class="row g-3 align-items-end">
+            <div class="col-md-3">
+                <label class="form-label text-muted small fw-bold">Buscar</label>
+                <input type="text" class="form-control" placeholder="Buscar por nombre o marca..." />
+            </div>
+
+
+            <div class="col-md-3">
+                <label class="form-label text-muted small fw-bold"></label>
+            </div>
+
+        </div>
+    </div>
+
+
+</div>
+
+
+
+
+
+@code {
+
+}
